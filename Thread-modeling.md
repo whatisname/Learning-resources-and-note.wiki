@@ -1,0 +1,1 @@
+Gist Link: [Thred Modeling Desiging for Security - Study Note](https://gist.github.com/whatisname/e72daf3ffbec7835abb8ac4494d35075)
